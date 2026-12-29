@@ -7,7 +7,15 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About
+      - href: hard.qmd
+        text: Firmware
+      - href: soft.qmd
+        text: Software
+      - href: mech.qmd
+        text: Mechanical
+
 
 format:
   html:

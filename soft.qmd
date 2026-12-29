@@ -1,0 +1,17 @@
+---
+title: "Software and Web Development Experience"
+---
+
+## Optro
+
+## SwapMeet
+
+## Solulu
+
+## Course work
+
+### CS70: Data Structures and Algorithms
+
+### CS60: Principles of Computer Science
+
+### CS5: Introduction to Computer Science

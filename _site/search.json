@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Lindsey’s Portfolio",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Hi! Welcome to my portfolio website! My name is Lindsey Sands, and I am a senior engineering major at Harvey Mudd College in Claremont, California, USA. I have experiences across the different engineering discplines with focuses on embedded software and web development. I am looking for jobs across industries, as the kind of work I do doesn’t matter as much to me as the challenge it presents me. I’m looking for a career that utilizes my interdisciplinary background as much as possible. I also want a job where I can get my hands dirty.\n\n\n\n\n\nYou can find more technical information about me on LinkedIn or Github."
+  },
+  {
+    "objectID": "about.html#introduction",
+    "href": "about.html#introduction",
+    "title": "About Me",
+    "section": "",
+    "text": "Hi! Welcome to my portfolio website! My name is Lindsey Sands, and I am a senior engineering major at Harvey Mudd College in Claremont, California, USA. I have experiences across the different engineering discplines with focuses on embedded software and web development. I am looking for jobs across industries, as the kind of work I do doesn’t matter as much to me as the challenge it presents me. I’m looking for a career that utilizes my interdisciplinary background as much as possible. I also want a job where I can get my hands dirty.\n\n\n\n\n\nYou can find more technical information about me on LinkedIn or Github."
+  },
+  {
+    "objectID": "about.html#frequently-asked-questions-faqs",
+    "href": "about.html#frequently-asked-questions-faqs",
+    "title": "About Me",
+    "section": "Frequently Asked Questions (FAQs)",
+    "text": "Frequently Asked Questions (FAQs)\n\n\n\n\n\n\nNoteWhere are you from?\n\n\n\n\n\nI am originally from Columbia, Maryland. I was born in Southern California, but my family moved to Maryland when I was about 1 year old, so Maryland is all I remember.\n\n\n\n\n\n\n\n\n\nNoteWhere kind of engineering major are you?\n\n\n\n\n\nGeneral! My degree is in General Engineering because that is the only engineering degree Harvey Mudd offers. The reason for this is that they (Mudd) want to train engineers to understand and solve problems across discplines.\nI initially entered college wanting to be an environmental engineer but found my self gravitating towards computers and coding during my first semester. The general engineering program has given me the flexibility to explore different disciplines while staying on track to graduate in four years.\nFun fact: Every summer while I was at Mudd, I had a job in a different discipline. - Freshman year: Molecular/Chemical Engineering - Sophomore year: Civil/Environmental Engineering - Junior year: Software Engineering"
+  },
+  {
+    "objectID": "hard.html",
+    "href": "hard.html",
+    "title": "Firmware Experience",
+    "section": "",
+    "text": "Mosaic Design Labs"
+  },
+  {
+    "objectID": "hard.html#mosaic-design-labs",
+    "href": "hard.html#mosaic-design-labs",
+    "title": "Firmware Experience",
+    "section": "Mosaic Design Labs",
+    "text": "Mosaic Design Labs"
+  },
+  {
+    "objectID": "hard.html#just-dance",
+    "href": "hard.html#just-dance",
+    "title": "Firmware Experience",
+    "section": "Just Dance",
+    "text": "Just Dance"
+  },
+  {
+    "objectID": "hard.html#just-dance-and-microps",
+    "href": "hard.html#just-dance-and-microps",
+    "title": "Firmware Experience",
+    "section": "Just Dance and MicroPs",
+    "text": "Just Dance and MicroPs"
+  },
+  {
+    "objectID": "soft.html#swapmeet",
+    "href": "soft.html#swapmeet",
+    "title": "Software and Web Development Experience",
+    "section": "SwapMeet",
+    "text": "SwapMeet"
+  },
+  {
+    "objectID": "soft.html#solulu",
+    "href": "soft.html#solulu",
+    "title": "Software and Web Development Experience",
+    "section": "Solulu",
+    "text": "Solulu"
+  },
+  {
+    "objectID": "soft.html#course-work",
+    "href": "soft.html#course-work",
+    "title": "Software and Web Development Experience",
+    "section": "Course work",
+    "text": "Course work\n\nCS70: Data Structures and Algorithms\n\n\nCS60: Principles of Computer Science\n\n\nCS5: Introduction to Computer Science"
+  },
+  {
+    "objectID": "mech.html#mechanical-design",
+    "href": "mech.html#mechanical-design",
+    "title": "Mechincal Engineering Experience",
+    "section": "Mechanical Design",
+    "text": "Mechanical Design"
+  },
+  {
+    "objectID": "mech.html#e4-hammer",
+    "href": "mech.html#e4-hammer",
+    "title": "Mechincal Engineering Experience",
+    "section": "E4 Hammer",
+    "text": "E4 Hammer"
+  },
+  {
+    "objectID": "hard.html#underwater-robot",
+    "href": "hard.html#underwater-robot",
+    "title": "Firmware Experience",
+    "section": "Underwater Robot",
+    "text": "Underwater Robot"
+  },
+  {
+    "objectID": "hard.html#underwater-robot-team",
+    "href": "hard.html#underwater-robot-team",
+    "title": "Firmware Experience",
+    "section": "Underwater Robot Team",
+    "text": "Underwater Robot Team"
+  },
+  {
+    "objectID": "mech.html#underwater-robot-team",
+    "href": "mech.html#underwater-robot-team",
+    "title": "Mechincal Engineering Experience",
+    "section": "Underwater Robot Team",
+    "text": "Underwater Robot Team"
+  },
+  {
+    "objectID": "hard.html#hardware-hackathon",
+    "href": "hard.html#hardware-hackathon",
+    "title": "Firmware Experience",
+    "section": "Hardware Hackathon",
+    "text": "Hardware Hackathon"
+  }
+]

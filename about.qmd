@@ -1,5 +1,31 @@
 ---
-title: "About"
+title: "About Me"
 ---
 
-About this site
+## Introduction
+Hi! Welcome to my portfolio website! My name is Lindsey Sands, and I am a senior engineering major at Harvey Mudd College in Claremont, California, USA. I have experiences across the different engineering discplines with focuses on embedded software and web development. I am looking for jobs across industries, as the kind of work I do doesn't matter as much to me as the challenge it presents me. I'm looking for a career that utilizes my interdisciplinary background as much as possible. I also want a job where I can get my hands dirty. 
+
+![](images/headshot.JPG){width=70% fig-align="center"}
+
+You can find more technical information about me on [LinkedIn](https://www.linkedin.com/in/lindseyarsands/) or [Github](https://github.com/lsands5400).
+
+## Frequently Asked Questions (FAQs)
+
+::: {.callout-note collapse="true" title="Where are you from?"}
+
+I am originally from Columbia, Maryland. I was born in Southern California, but my family moved to Maryland when I was about 1 year old, so Maryland is all I remember. 
+
+:::
+
+::: {.callout-note collapse="true" title="Where kind of engineering major are you?"}
+
+General! My degree is in General Engineering because that is the only engineering degree Harvey Mudd offers. The reason for this is that they (Mudd) want to train engineers to understand and solve problems across discplines. 
+
+I initially entered college wanting to be an environmental engineer but found my self gravitating towards computers and coding during my first semester. The general engineering program has given me the flexibility to explore different disciplines while staying on track to graduate in four years. 
+
+Fun fact: Every summer while I was at Mudd, I had a job in a different discipline. 
+- Freshman year: Molecular/Chemical Engineering
+- Sophomore year: Civil/Environmental Engineering
+- Junior year: Software Engineering
+
+:::
